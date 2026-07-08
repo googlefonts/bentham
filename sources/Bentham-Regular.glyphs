@@ -4,6 +4,11 @@ date = "2007-11-04 18:33:19 +0000";
 familyName = Bentham;
 featurePrefixes = (
 {
+code = "languagesystem grek dflt;
+languagesystem latn dflt;";
+name = LanguageSystems;
+},
+{
 code = "lookup _liga__Standard_Ligatures_lookup_0 {
     sub f f by uniFB00;
     sub f i by fi;
@@ -26,7 +31,41 @@ tag = liga;
 );
 fontMaster = (
 {
-id = default;
+customParameters = (
+{
+name = typoAscender;
+value = 768;
+},
+{
+name = typoDescender;
+value = -256;
+},
+{
+name = typoLineGap;
+value = 92;
+},
+{
+name = winAscent;
+value = 879;
+},
+{
+name = winDescent;
+value = 260;
+},
+{
+name = hheaAscender;
+value = 879;
+},
+{
+name = hheaDescender;
+value = -260;
+},
+{
+name = hheaLineGap;
+value = 92;
+}
+);
+id = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 metricValues = (
 {
 },
@@ -40,27 +79,7 @@ pos = 20;
 pos = 768;
 },
 {
-pos = 256;
-},
-{
-pos = 92;
-},
-{
-},
-{
-},
-{
-pos = 92;
-},
-{
-pos = 1;
-},
-{
-},
-{
-pos = 1;
-},
-{
+pos = -256;
 },
 {
 pos = 666;
@@ -91,6 +110,7 @@ pos = 50;
 pos = 264;
 }
 );
+name = Regular;
 visible = 1;
 }
 );
@@ -99,7 +119,7 @@ glyphs = (
 glyphname = .notdef;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -129,7 +149,7 @@ width = 372;
 glyphname = .null;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 width = 0;
 }
@@ -139,18 +159,18 @@ width = 0;
 glyphname = nonmarkingreturn;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 width = 340;
 }
 );
 },
 {
-category = Base;
+category = Letter;
 glyphname = uni0013;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 width = 739;
 }
@@ -158,11 +178,11 @@ width = 739;
 unicode = 19;
 },
 {
-category = Base;
+category = Letter;
 glyphname = space;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 width = 204;
 }
@@ -170,11 +190,11 @@ width = 204;
 unicode = 32;
 },
 {
-category = Base;
+category = Letter;
 glyphname = exclam;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -220,11 +240,11 @@ width = 425;
 unicode = 33;
 },
 {
-category = Base;
+category = Letter;
 glyphname = quotedbl;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -270,11 +290,11 @@ width = 223;
 unicode = 34;
 },
 {
-category = Base;
+category = Letter;
 glyphname = numbersign;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -326,11 +346,11 @@ width = 512;
 unicode = 35;
 },
 {
-category = Base;
+category = Letter;
 glyphname = dollar;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -447,11 +467,11 @@ width = 587;
 unicode = 36;
 },
 {
-category = Base;
+category = Letter;
 glyphname = percent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -550,11 +570,11 @@ width = 512;
 unicode = 37;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ampersand;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -684,11 +704,11 @@ width = 627;
 unicode = 38;
 },
 {
-category = Base;
+category = Letter;
 glyphname = quotesingle;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -724,11 +744,11 @@ width = 204;
 unicode = 39;
 },
 {
-category = Base;
+category = Letter;
 glyphname = parenleft;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -775,11 +795,11 @@ width = 304;
 unicode = 40;
 },
 {
-category = Base;
+category = Letter;
 glyphname = parenright;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -826,11 +846,11 @@ width = 304;
 unicode = 41;
 },
 {
-category = Base;
+category = Letter;
 glyphname = asterisk;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -964,11 +984,11 @@ width = 569;
 unicode = 42;
 },
 {
-category = Base;
+category = Letter;
 glyphname = plus;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -995,11 +1015,11 @@ width = 512;
 unicode = 43;
 },
 {
-category = Base;
+category = Letter;
 glyphname = comma;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1037,11 +1057,11 @@ width = 254;
 unicode = 44;
 },
 {
-category = Base;
+category = Letter;
 glyphname = hyphen;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1060,11 +1080,11 @@ width = 472;
 unicode = 45;
 },
 {
-category = Base;
+category = Letter;
 glyphname = period;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1095,11 +1115,11 @@ width = 253;
 unicode = 46;
 },
 {
-category = Base;
+category = Letter;
 glyphname = slash;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1118,11 +1138,11 @@ width = 309;
 unicode = 47;
 },
 {
-category = Base;
+category = Letter;
 glyphname = zero;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1172,11 +1192,11 @@ width = 512;
 unicode = 48;
 },
 {
-category = Base;
+category = Letter;
 glyphname = one;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1207,11 +1227,11 @@ width = 512;
 unicode = 49;
 },
 {
-category = Base;
+category = Letter;
 glyphname = two;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1276,11 +1296,11 @@ width = 512;
 unicode = 50;
 },
 {
-category = Base;
+category = Letter;
 glyphname = three;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1355,11 +1375,11 @@ width = 512;
 unicode = 51;
 },
 {
-category = Base;
+category = Letter;
 glyphname = four;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1414,11 +1434,11 @@ width = 512;
 unicode = 52;
 },
 {
-category = Base;
+category = Letter;
 glyphname = five;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1481,11 +1501,11 @@ width = 512;
 unicode = 53;
 },
 {
-category = Base;
+category = Letter;
 glyphname = six;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1572,11 +1592,11 @@ width = 512;
 unicode = 54;
 },
 {
-category = Base;
+category = Letter;
 glyphname = seven;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1602,11 +1622,11 @@ width = 512;
 unicode = 55;
 },
 {
-category = Base;
+category = Letter;
 glyphname = eight;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1701,11 +1721,11 @@ width = 512;
 unicode = 56;
 },
 {
-category = Base;
+category = Letter;
 glyphname = nine;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1790,11 +1810,11 @@ width = 512;
 unicode = 57;
 },
 {
-category = Base;
+category = Letter;
 glyphname = colon;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1846,11 +1866,11 @@ width = 254;
 unicode = 58;
 },
 {
-category = Base;
+category = Letter;
 glyphname = semicolon;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1913,11 +1933,11 @@ width = 254;
 unicode = 59;
 },
 {
-category = Base;
+category = Letter;
 glyphname = less;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1940,11 +1960,11 @@ width = 510;
 unicode = 60;
 },
 {
-category = Base;
+category = Letter;
 glyphname = equal;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1972,11 +1992,11 @@ width = 512;
 unicode = 61;
 },
 {
-category = Base;
+category = Letter;
 glyphname = greater;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -1999,11 +2019,11 @@ width = 510;
 unicode = 62;
 },
 {
-category = Base;
+category = Letter;
 glyphname = question;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -2104,11 +2124,11 @@ width = 512;
 unicode = 63;
 },
 {
-category = Base;
+category = Letter;
 glyphname = at;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -2236,11 +2256,11 @@ width = 608;
 unicode = 64;
 },
 {
-category = Base;
+category = Letter;
 glyphname = A;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -2309,11 +2329,11 @@ width = 706;
 unicode = 65;
 },
 {
-category = Base;
+category = Letter;
 glyphname = B;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -2418,11 +2438,11 @@ width = 583;
 unicode = 66;
 },
 {
-category = Base;
+category = Letter;
 glyphname = C;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -2485,11 +2505,11 @@ width = 696;
 unicode = 67;
 },
 {
-category = Base;
+category = Letter;
 glyphname = D;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -2580,11 +2600,11 @@ width = 671;
 unicode = 68;
 },
 {
-category = Base;
+category = Letter;
 glyphname = E;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -2646,11 +2666,11 @@ width = 583;
 unicode = 69;
 },
 {
-category = Base;
+category = Letter;
 glyphname = F;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -2718,11 +2738,11 @@ width = 563;
 unicode = 70;
 },
 {
-category = Base;
+category = Letter;
 glyphname = G;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -2805,11 +2825,11 @@ width = 747;
 unicode = 71;
 },
 {
-category = Base;
+category = Letter;
 glyphname = H;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -2884,11 +2904,11 @@ width = 755;
 unicode = 72;
 },
 {
-category = Base;
+category = Letter;
 glyphname = I;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -2935,11 +2955,11 @@ width = 376;
 unicode = 73;
 },
 {
-category = Base;
+category = Letter;
 glyphname = J;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -3011,11 +3031,11 @@ width = 385;
 unicode = 74;
 },
 {
-category = Base;
+category = Letter;
 glyphname = K;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -3102,11 +3122,11 @@ width = 670;
 unicode = 75;
 },
 {
-category = Base;
+category = Letter;
 glyphname = L;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -3155,11 +3175,11 @@ width = 587;
 unicode = 76;
 },
 {
-category = Base;
+category = Letter;
 glyphname = M;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -3243,11 +3263,11 @@ width = 881;
 unicode = 77;
 },
 {
-category = Base;
+category = Letter;
 glyphname = N;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -3321,11 +3341,11 @@ width = 687;
 unicode = 78;
 },
 {
-category = Base;
+category = Letter;
 glyphname = O;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -3403,11 +3423,11 @@ width = 792;
 unicode = 79;
 },
 {
-category = Base;
+category = Letter;
 glyphname = P;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -3485,11 +3505,11 @@ width = 562;
 unicode = 80;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Q;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -3633,11 +3653,11 @@ width = 739;
 unicode = 81;
 },
 {
-category = Base;
+category = Letter;
 glyphname = R;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -3738,11 +3758,11 @@ width = 636;
 unicode = 82;
 },
 {
-category = Base;
+category = Letter;
 glyphname = S;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -3813,11 +3833,11 @@ width = 587;
 unicode = 83;
 },
 {
-category = Base;
+category = Letter;
 glyphname = T;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -3870,11 +3890,11 @@ width = 600;
 unicode = 84;
 },
 {
-category = Base;
+category = Letter;
 glyphname = U;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -3963,11 +3983,11 @@ width = 762;
 unicode = 85;
 },
 {
-category = Base;
+category = Letter;
 glyphname = V;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4024,11 +4044,11 @@ width = 700;
 unicode = 86;
 },
 {
-category = Base;
+category = Letter;
 glyphname = W;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4114,11 +4134,11 @@ width = 1013;
 unicode = 87;
 },
 {
-category = Base;
+category = Letter;
 glyphname = X;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4225,11 +4245,11 @@ width = 735;
 unicode = 88;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Y;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4294,11 +4314,11 @@ width = 645;
 unicode = 89;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Z;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4351,11 +4371,11 @@ width = 600;
 unicode = 90;
 },
 {
-category = Base;
+category = Letter;
 glyphname = bracketleft;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4378,11 +4398,11 @@ width = 282;
 unicode = 91;
 },
 {
-category = Base;
+category = Letter;
 glyphname = backslash;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4401,11 +4421,11 @@ width = 309;
 unicode = 92;
 },
 {
-category = Base;
+category = Letter;
 glyphname = bracketright;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4428,11 +4448,11 @@ width = 282;
 unicode = 93;
 },
 {
-category = Base;
+category = Letter;
 glyphname = asciicircum;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4453,11 +4473,11 @@ width = 421;
 unicode = 94;
 },
 {
-category = Base;
+category = Letter;
 glyphname = underscore;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4476,11 +4496,11 @@ width = 531;
 unicode = 95;
 },
 {
-category = Base;
+category = Letter;
 glyphname = grave;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4499,11 +4519,11 @@ width = 421;
 unicode = 96;
 },
 {
-category = Base;
+category = Letter;
 glyphname = a;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4605,11 +4625,11 @@ width = 467;
 unicode = 97;
 },
 {
-category = Base;
+category = Letter;
 glyphname = b;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4686,11 +4706,11 @@ width = 522;
 unicode = 98;
 },
 {
-category = Base;
+category = Letter;
 glyphname = c;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4756,11 +4776,11 @@ width = 434;
 unicode = 99;
 },
 {
-category = Base;
+category = Letter;
 glyphname = d;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4838,11 +4858,11 @@ width = 501;
 unicode = 100;
 },
 {
-category = Base;
+category = Letter;
 glyphname = e;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4910,11 +4930,11 @@ width = 450;
 unicode = 101;
 },
 {
-category = Base;
+category = Letter;
 glyphname = f;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -4984,11 +5004,11 @@ width = 389;
 unicode = 102;
 },
 {
-category = Base;
+category = Letter;
 glyphname = g;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -5126,11 +5146,11 @@ width = 477;
 unicode = 103;
 },
 {
-category = Base;
+category = Letter;
 glyphname = h;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -5231,11 +5251,11 @@ width = 563;
 unicode = 104;
 },
 {
-category = Base;
+category = Letter;
 glyphname = i;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -5289,11 +5309,11 @@ width = 313;
 unicode = 105;
 },
 {
-category = Base;
+category = Letter;
 glyphname = j;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -5367,11 +5387,11 @@ width = 317;
 unicode = 106;
 },
 {
-category = Base;
+category = Letter;
 glyphname = k;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -5449,11 +5469,11 @@ width = 533;
 unicode = 107;
 },
 {
-category = Base;
+category = Letter;
 glyphname = l;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -5495,11 +5515,11 @@ width = 272;
 unicode = 108;
 },
 {
-category = Base;
+category = Letter;
 glyphname = m;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -5609,11 +5629,11 @@ width = 813;
 unicode = 109;
 },
 {
-category = Base;
+category = Letter;
 glyphname = n;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -5690,11 +5710,11 @@ width = 575;
 unicode = 110;
 },
 {
-category = Base;
+category = Letter;
 glyphname = o;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -5748,11 +5768,11 @@ width = 486;
 unicode = 111;
 },
 {
-category = Base;
+category = Letter;
 glyphname = p;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -5823,11 +5843,11 @@ width = 520;
 unicode = 112;
 },
 {
-category = Base;
+category = Letter;
 glyphname = q;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -5904,11 +5924,11 @@ width = 520;
 unicode = 113;
 },
 {
-category = Base;
+category = Letter;
 glyphname = r;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -5970,11 +5990,11 @@ width = 432;
 unicode = 114;
 },
 {
-category = Base;
+category = Letter;
 glyphname = s;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6055,11 +6075,11 @@ width = 399;
 unicode = 115;
 },
 {
-category = Base;
+category = Letter;
 glyphname = t;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6119,11 +6139,11 @@ width = 387;
 unicode = 116;
 },
 {
-category = Base;
+category = Letter;
 glyphname = u;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6181,11 +6201,11 @@ width = 555;
 unicode = 117;
 },
 {
-category = Base;
+category = Letter;
 glyphname = v;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6237,11 +6257,11 @@ width = 552;
 unicode = 118;
 },
 {
-category = Base;
+category = Letter;
 glyphname = w;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6301,11 +6321,11 @@ width = 791;
 unicode = 119;
 },
 {
-category = Base;
+category = Letter;
 glyphname = x;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6396,11 +6416,11 @@ width = 540;
 unicode = 120;
 },
 {
-category = Base;
+category = Letter;
 glyphname = y;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6479,11 +6499,11 @@ width = 548;
 unicode = 121;
 },
 {
-category = Base;
+category = Letter;
 glyphname = z;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6524,11 +6544,11 @@ width = 465;
 unicode = 122;
 },
 {
-category = Base;
+category = Letter;
 glyphname = braceleft;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6555,11 +6575,11 @@ width = 282;
 unicode = 123;
 },
 {
-category = Base;
+category = Letter;
 glyphname = bar;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6578,11 +6598,11 @@ width = 309;
 unicode = 124;
 },
 {
-category = Base;
+category = Letter;
 glyphname = braceright;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6609,11 +6629,11 @@ width = 282;
 unicode = 125;
 },
 {
-category = Base;
+category = Letter;
 glyphname = nbspace;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 width = 276;
 }
@@ -6621,11 +6641,11 @@ width = 276;
 unicode = 160;
 },
 {
-category = Base;
+category = Letter;
 glyphname = exclamdown;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6670,11 +6690,11 @@ width = 425;
 unicode = 161;
 },
 {
-category = Base;
+category = Letter;
 glyphname = sterling;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6790,11 +6810,11 @@ width = 512;
 unicode = 163;
 },
 {
-category = Base;
+category = Letter;
 glyphname = currency;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6863,11 +6883,11 @@ width = 512;
 unicode = 164;
 },
 {
-category = Base;
+category = Letter;
 glyphname = brokenbar;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -6895,11 +6915,11 @@ width = 309;
 unicode = 166;
 },
 {
-category = Base;
+category = Letter;
 glyphname = section;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7011,11 +7031,11 @@ width = 372;
 unicode = 167;
 },
 {
-category = Base;
+category = Letter;
 glyphname = dieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7067,11 +7087,11 @@ width = 421;
 unicode = 168;
 },
 {
-category = Base;
+category = Letter;
 glyphname = copyright;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7162,11 +7182,11 @@ width = 512;
 unicode = 169;
 },
 {
-category = Base;
+category = Letter;
 glyphname = guillemotleft;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7202,11 +7222,11 @@ width = 503;
 unicode = 171;
 },
 {
-category = Base;
+category = Letter;
 glyphname = registered;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7342,11 +7362,11 @@ width = 512;
 unicode = 174;
 },
 {
-category = Base;
+category = Letter;
 glyphname = acute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7365,11 +7385,11 @@ width = 421;
 unicode = 180;
 },
 {
-category = Base;
+category = Letter;
 glyphname = guillemotright;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7405,11 +7425,11 @@ width = 503;
 unicode = 187;
 },
 {
-category = Base;
+category = Letter;
 glyphname = questiondown;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7510,11 +7530,11 @@ width = 512;
 unicode = 191;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Agrave;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7531,11 +7551,11 @@ width = 734;
 unicode = 192;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Aacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7552,11 +7572,11 @@ width = 734;
 unicode = 193;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Acircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7573,11 +7593,11 @@ width = 734;
 unicode = 194;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Atilde;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7594,11 +7614,11 @@ width = 734;
 unicode = 195;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Adieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7615,11 +7635,11 @@ width = 734;
 unicode = 196;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Aring;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7636,11 +7656,11 @@ width = 734;
 unicode = 197;
 },
 {
-category = Base;
+category = Letter;
 glyphname = AE;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7728,11 +7748,11 @@ width = 911;
 unicode = 198;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ccedilla;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7871,11 +7891,11 @@ width = 696;
 unicode = 199;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Egrave;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7892,11 +7912,11 @@ width = 583;
 unicode = 200;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Eacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7913,11 +7933,11 @@ width = 583;
 unicode = 201;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ecircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7934,11 +7954,11 @@ width = 583;
 unicode = 202;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Edieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7955,11 +7975,11 @@ width = 583;
 unicode = 203;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Igrave;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7976,11 +7996,11 @@ width = 376;
 unicode = 204;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Iacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -7997,11 +8017,11 @@ width = 376;
 unicode = 205;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Icircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8018,11 +8038,11 @@ width = 376;
 unicode = 206;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Idieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8039,11 +8059,11 @@ width = 376;
 unicode = 207;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Eth;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 width = 671;
 }
@@ -8051,11 +8071,11 @@ width = 671;
 unicode = 208;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ntilde;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8072,11 +8092,11 @@ width = 687;
 unicode = 209;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ograve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8093,11 +8113,11 @@ width = 792;
 unicode = 210;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Oacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8114,11 +8134,11 @@ width = 792;
 unicode = 211;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ocircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8135,11 +8155,11 @@ width = 792;
 unicode = 212;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Otilde;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8156,11 +8176,11 @@ width = 792;
 unicode = 213;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Odieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8177,11 +8197,11 @@ width = 792;
 unicode = 214;
 },
 {
-category = Base;
+category = Letter;
 glyphname = multiply;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8208,11 +8228,11 @@ width = 512;
 unicode = 215;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Oslash;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8225,11 +8245,11 @@ width = 792;
 unicode = 216;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ugrave;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8246,11 +8266,11 @@ width = 762;
 unicode = 217;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Uacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8267,11 +8287,11 @@ width = 762;
 unicode = 218;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ucircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8288,11 +8308,11 @@ width = 762;
 unicode = 219;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Udieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8309,11 +8329,11 @@ width = 762;
 unicode = 220;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Yacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8330,11 +8350,11 @@ width = 645;
 unicode = 221;
 },
 {
-category = Base;
+category = Letter;
 glyphname = agrave;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8351,11 +8371,11 @@ width = 435;
 unicode = 224;
 },
 {
-category = Base;
+category = Letter;
 glyphname = aacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8372,11 +8392,11 @@ width = 435;
 unicode = 225;
 },
 {
-category = Base;
+category = Letter;
 glyphname = acircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8393,11 +8413,11 @@ width = 435;
 unicode = 226;
 },
 {
-category = Base;
+category = Letter;
 glyphname = atilde;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8414,11 +8434,11 @@ width = 435;
 unicode = 227;
 },
 {
-category = Base;
+category = Letter;
 glyphname = adieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8435,11 +8455,11 @@ width = 435;
 unicode = 228;
 },
 {
-category = Base;
+category = Letter;
 glyphname = aring;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8456,11 +8476,11 @@ width = 435;
 unicode = 229;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ae;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8609,11 +8629,11 @@ width = 696;
 unicode = 230;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ccedilla;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8702,11 +8722,11 @@ width = 434;
 unicode = 231;
 },
 {
-category = Base;
+category = Letter;
 glyphname = egrave;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8722,11 +8742,11 @@ width = 421;
 unicode = 232;
 },
 {
-category = Base;
+category = Letter;
 glyphname = eacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8743,11 +8763,11 @@ width = 421;
 unicode = 233;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ecircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8764,11 +8784,11 @@ width = 421;
 unicode = 234;
 },
 {
-category = Base;
+category = Letter;
 glyphname = edieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8785,11 +8805,11 @@ width = 421;
 unicode = 235;
 },
 {
-category = Base;
+category = Letter;
 glyphname = igrave;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8806,11 +8826,11 @@ width = 262;
 unicode = 236;
 },
 {
-category = Base;
+category = Letter;
 glyphname = iacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8827,11 +8847,11 @@ width = 262;
 unicode = 237;
 },
 {
-category = Base;
+category = Letter;
 glyphname = icircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8848,11 +8868,11 @@ width = 262;
 unicode = 238;
 },
 {
-category = Base;
+category = Letter;
 glyphname = idieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8869,11 +8889,11 @@ width = 262;
 unicode = 239;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ntilde;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8890,11 +8910,11 @@ width = 524;
 unicode = 241;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ograve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8911,11 +8931,11 @@ width = 476;
 unicode = 242;
 },
 {
-category = Base;
+category = Letter;
 glyphname = oacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8932,11 +8952,11 @@ width = 476;
 unicode = 243;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ocircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8953,11 +8973,11 @@ width = 476;
 unicode = 244;
 },
 {
-category = Base;
+category = Letter;
 glyphname = otilde;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8974,11 +8994,11 @@ width = 476;
 unicode = 245;
 },
 {
-category = Base;
+category = Letter;
 glyphname = odieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -8995,11 +9015,11 @@ width = 476;
 unicode = 246;
 },
 {
-category = Base;
+category = Letter;
 glyphname = divide;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9052,11 +9072,11 @@ width = 512;
 unicode = 247;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ugrave;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9073,11 +9093,11 @@ width = 509;
 unicode = 249;
 },
 {
-category = Base;
+category = Letter;
 glyphname = uacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9094,11 +9114,11 @@ width = 509;
 unicode = 250;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ucircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9115,11 +9135,11 @@ width = 509;
 unicode = 251;
 },
 {
-category = Base;
+category = Letter;
 glyphname = udieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9136,11 +9156,11 @@ width = 509;
 unicode = 252;
 },
 {
-category = Base;
+category = Letter;
 glyphname = yacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9157,11 +9177,11 @@ width = 548;
 unicode = 253;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ydieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9178,11 +9198,11 @@ width = 524;
 unicode = 255;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Amacron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9195,11 +9215,11 @@ width = 734;
 unicode = 256;
 },
 {
-category = Base;
+category = Letter;
 glyphname = amacron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9212,11 +9232,11 @@ width = 435;
 unicode = 257;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Abreve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9229,11 +9249,11 @@ width = 734;
 unicode = 258;
 },
 {
-category = Base;
+category = Letter;
 glyphname = abreve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9246,11 +9266,11 @@ width = 435;
 unicode = 259;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Aogonek;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9263,11 +9283,11 @@ width = 734;
 unicode = 260;
 },
 {
-category = Base;
+category = Letter;
 glyphname = aogonek;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9410,11 +9430,11 @@ width = 458;
 unicode = 261;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Cacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9431,11 +9451,11 @@ width = 696;
 unicode = 262;
 },
 {
-category = Base;
+category = Letter;
 glyphname = cacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9452,11 +9472,11 @@ width = 454;
 unicode = 263;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ccircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9473,11 +9493,11 @@ width = 696;
 unicode = 264;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ccircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9494,11 +9514,11 @@ width = 454;
 unicode = 265;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Cdotaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9511,11 +9531,11 @@ width = 696;
 unicode = 266;
 },
 {
-category = Base;
+category = Letter;
 glyphname = cdotaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9528,11 +9548,11 @@ width = 454;
 unicode = 267;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ccaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9549,11 +9569,11 @@ width = 696;
 unicode = 268;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ccaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9570,11 +9590,11 @@ width = 454;
 unicode = 269;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Dcaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9591,11 +9611,11 @@ width = 671;
 unicode = 270;
 },
 {
-category = Base;
+category = Letter;
 glyphname = dcaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9612,11 +9632,11 @@ width = 606;
 unicode = 271;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Dcroat;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9629,11 +9649,11 @@ width = 671;
 unicode = 272;
 },
 {
-category = Base;
+category = Letter;
 glyphname = dcroat;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9646,11 +9666,11 @@ width = 478;
 unicode = 273;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Emacron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9663,11 +9683,11 @@ width = 583;
 unicode = 274;
 },
 {
-category = Base;
+category = Letter;
 glyphname = emacron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9680,11 +9700,11 @@ width = 442;
 unicode = 275;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ebreve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9697,11 +9717,11 @@ width = 583;
 unicode = 276;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ebreve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9714,11 +9734,11 @@ width = 442;
 unicode = 277;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Edotaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9731,11 +9751,11 @@ width = 583;
 unicode = 278;
 },
 {
-category = Base;
+category = Letter;
 glyphname = edotaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9748,11 +9768,11 @@ width = 442;
 unicode = 279;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Eogonek;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9765,11 +9785,11 @@ width = 583;
 unicode = 280;
 },
 {
-category = Base;
+category = Letter;
 glyphname = eogonek;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9880,11 +9900,11 @@ width = 442;
 unicode = 281;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ecaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9897,11 +9917,11 @@ width = 583;
 unicode = 282;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ecaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9918,11 +9938,11 @@ width = 442;
 unicode = 283;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Gcircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9935,11 +9955,11 @@ width = 747;
 unicode = 284;
 },
 {
-category = Base;
+category = Letter;
 glyphname = gcircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9956,11 +9976,11 @@ width = 477;
 unicode = 285;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Gbreve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9973,11 +9993,11 @@ width = 747;
 unicode = 286;
 },
 {
-category = Base;
+category = Letter;
 glyphname = gbreve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -9990,11 +10010,11 @@ width = 477;
 unicode = 287;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Gdotaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10007,11 +10027,11 @@ width = 747;
 unicode = 288;
 },
 {
-category = Base;
+category = Letter;
 glyphname = gdotaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10024,11 +10044,11 @@ width = 477;
 unicode = 289;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Gcommaaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10041,11 +10061,11 @@ width = 747;
 unicode = 290;
 },
 {
-category = Base;
+category = Letter;
 glyphname = gcommaaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10058,11 +10078,11 @@ width = 477;
 unicode = 291;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Hcircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10075,11 +10095,11 @@ width = 755;
 unicode = 292;
 },
 {
-category = Base;
+category = Letter;
 glyphname = hcircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10092,11 +10112,11 @@ width = 563;
 unicode = 293;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Hbar;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10109,11 +10129,11 @@ width = 755;
 unicode = 294;
 },
 {
-category = Base;
+category = Letter;
 glyphname = hbar;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10126,11 +10146,11 @@ width = 563;
 unicode = 295;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Itilde;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10147,11 +10167,11 @@ width = 376;
 unicode = 296;
 },
 {
-category = Base;
+category = Letter;
 glyphname = itilde;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10168,11 +10188,11 @@ width = 262;
 unicode = 297;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Imacron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10185,11 +10205,11 @@ width = 376;
 unicode = 298;
 },
 {
-category = Base;
+category = Letter;
 glyphname = imacron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10202,11 +10222,11 @@ width = 262;
 unicode = 299;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ibreve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10219,11 +10239,11 @@ width = 376;
 unicode = 300;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ibreve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10236,11 +10256,11 @@ width = 262;
 unicode = 301;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Iogonek;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10253,11 +10273,11 @@ width = 376;
 unicode = 302;
 },
 {
-category = Base;
+category = Letter;
 glyphname = iogonek;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10353,11 +10373,11 @@ width = 262;
 unicode = 303;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Idotaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10370,11 +10390,11 @@ width = 376;
 unicode = 304;
 },
 {
-category = Base;
+category = Letter;
 glyphname = dotlessi;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10407,11 +10427,11 @@ width = 262;
 unicode = 305;
 },
 {
-category = Base;
+category = Letter;
 glyphname = IJ;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10429,11 +10449,11 @@ width = 593;
 unicode = 306;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ij;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10450,11 +10470,11 @@ width = 485;
 unicode = 307;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Jcircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10471,11 +10491,11 @@ width = 385;
 unicode = 308;
 },
 {
-category = Base;
+category = Letter;
 glyphname = jcircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10539,11 +10559,11 @@ width = 286;
 unicode = 309;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Kcommaaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10556,11 +10576,11 @@ width = 670;
 unicode = 310;
 },
 {
-category = Base;
+category = Letter;
 glyphname = kcommaaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10577,11 +10597,11 @@ width = 505;
 unicode = 311;
 },
 {
-category = Base;
+category = Letter;
 glyphname = kgreenlandic;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10651,11 +10671,11 @@ width = 555;
 unicode = 312;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Lacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10668,11 +10688,11 @@ width = 587;
 unicode = 313;
 },
 {
-category = Base;
+category = Letter;
 glyphname = lacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10685,11 +10705,11 @@ width = 258;
 unicode = 314;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Lcommaaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10702,11 +10722,11 @@ width = 587;
 unicode = 315;
 },
 {
-category = Base;
+category = Letter;
 glyphname = lcommaaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10723,11 +10743,11 @@ width = 258;
 unicode = 316;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Lcaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10740,11 +10760,11 @@ width = 587;
 unicode = 317;
 },
 {
-category = Base;
+category = Letter;
 glyphname = lcaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10761,11 +10781,11 @@ width = 258;
 unicode = 318;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ldot;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10778,11 +10798,11 @@ width = 587;
 unicode = 319;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ldot;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10795,11 +10815,11 @@ width = 258;
 unicode = 320;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Lslash;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10812,11 +10832,11 @@ width = 587;
 unicode = 321;
 },
 {
-category = Base;
+category = Letter;
 glyphname = lslash;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10829,11 +10849,11 @@ width = 258;
 unicode = 322;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Nacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10850,11 +10870,11 @@ width = 687;
 unicode = 323;
 },
 {
-category = Base;
+category = Letter;
 glyphname = nacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10871,11 +10891,11 @@ width = 575;
 unicode = 324;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ncommaaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10888,11 +10908,11 @@ width = 687;
 unicode = 325;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ncommaaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10909,11 +10929,11 @@ width = 575;
 unicode = 326;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ncaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10930,11 +10950,11 @@ width = 687;
 unicode = 327;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ncaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10951,11 +10971,11 @@ width = 575;
 unicode = 328;
 },
 {
-category = Base;
+category = Letter;
 glyphname = napostrophe;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10968,11 +10988,11 @@ width = 575;
 unicode = 329;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Omacron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -10985,11 +11005,11 @@ width = 792;
 unicode = 332;
 },
 {
-category = Base;
+category = Letter;
 glyphname = omacron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11002,11 +11022,11 @@ width = 476;
 unicode = 333;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Obreve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11019,11 +11039,11 @@ width = 792;
 unicode = 334;
 },
 {
-category = Base;
+category = Letter;
 glyphname = obreve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11036,11 +11056,11 @@ width = 476;
 unicode = 335;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ohungarumlaut;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11057,11 +11077,11 @@ width = 792;
 unicode = 336;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ohungarumlaut;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11078,11 +11098,11 @@ width = 476;
 unicode = 337;
 },
 {
-category = Base;
+category = Letter;
 glyphname = OE;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11095,11 +11115,11 @@ width = 792;
 unicode = 338;
 },
 {
-category = Base;
+category = Letter;
 glyphname = oe;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11198,11 +11218,11 @@ width = 442;
 unicode = 339;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Racute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11215,11 +11235,11 @@ width = 636;
 unicode = 340;
 },
 {
-category = Base;
+category = Letter;
 glyphname = racute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11236,11 +11256,11 @@ width = 432;
 unicode = 341;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Rcommaaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11253,11 +11273,11 @@ width = 636;
 unicode = 342;
 },
 {
-category = Base;
+category = Letter;
 glyphname = rcommaaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11274,11 +11294,11 @@ width = 432;
 unicode = 343;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Rcaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11295,11 +11315,11 @@ width = 636;
 unicode = 344;
 },
 {
-category = Base;
+category = Letter;
 glyphname = rcaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11316,11 +11336,11 @@ width = 432;
 unicode = 345;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Sacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11337,11 +11357,11 @@ width = 587;
 unicode = 346;
 },
 {
-category = Base;
+category = Letter;
 glyphname = sacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11358,11 +11378,11 @@ width = 399;
 unicode = 347;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Scircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11375,11 +11395,11 @@ width = 587;
 unicode = 348;
 },
 {
-category = Base;
+category = Letter;
 glyphname = scircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11392,11 +11412,11 @@ width = 399;
 unicode = 349;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Scedilla;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11490,11 +11510,11 @@ width = 587;
 unicode = 350;
 },
 {
-category = Base;
+category = Letter;
 glyphname = scedilla;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11598,11 +11618,11 @@ width = 399;
 unicode = 351;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Scaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11619,11 +11639,11 @@ width = 587;
 unicode = 352;
 },
 {
-category = Base;
+category = Letter;
 glyphname = scaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11640,11 +11660,11 @@ width = 399;
 unicode = 353;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Tcommaaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11657,11 +11677,11 @@ width = 600;
 unicode = 354;
 },
 {
-category = Base;
+category = Letter;
 glyphname = tcommaaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11678,11 +11698,11 @@ width = 387;
 unicode = 355;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Tcaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11699,11 +11719,11 @@ width = 600;
 unicode = 356;
 },
 {
-category = Base;
+category = Letter;
 glyphname = tcaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11720,11 +11740,11 @@ width = 387;
 unicode = 357;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Tbar;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11737,11 +11757,11 @@ width = 600;
 unicode = 358;
 },
 {
-category = Base;
+category = Letter;
 glyphname = tbar;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11754,11 +11774,11 @@ width = 387;
 unicode = 359;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Utilde;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11775,11 +11795,11 @@ width = 762;
 unicode = 360;
 },
 {
-category = Base;
+category = Letter;
 glyphname = utilde;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11796,11 +11816,11 @@ width = 555;
 unicode = 361;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Umacron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11813,11 +11833,11 @@ width = 762;
 unicode = 362;
 },
 {
-category = Base;
+category = Letter;
 glyphname = umacron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11830,11 +11850,11 @@ width = 555;
 unicode = 363;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ubreve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11847,11 +11867,11 @@ width = 762;
 unicode = 364;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ubreve;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11864,11 +11884,11 @@ width = 555;
 unicode = 365;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Uring;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11881,11 +11901,11 @@ width = 762;
 unicode = 366;
 },
 {
-category = Base;
+category = Letter;
 glyphname = uring;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11902,11 +11922,11 @@ width = 555;
 unicode = 367;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Uhungarumlaut;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11923,11 +11943,11 @@ width = 762;
 unicode = 368;
 },
 {
-category = Base;
+category = Letter;
 glyphname = uhungarumlaut;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11944,11 +11964,11 @@ width = 555;
 unicode = 369;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Uogonek;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -11961,11 +11981,11 @@ width = 762;
 unicode = 370;
 },
 {
-category = Base;
+category = Letter;
 glyphname = uogonek;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12064,11 +12084,11 @@ width = 555;
 unicode = 371;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Wcircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12085,11 +12105,11 @@ width = 1013;
 unicode = 372;
 },
 {
-category = Base;
+category = Letter;
 glyphname = wcircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12106,11 +12126,11 @@ width = 791;
 unicode = 373;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ycircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12127,11 +12147,11 @@ width = 645;
 unicode = 374;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ycircumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12148,11 +12168,11 @@ width = 548;
 unicode = 375;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Ydieresis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12169,11 +12189,11 @@ width = 645;
 unicode = 376;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Zacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12190,11 +12210,11 @@ width = 600;
 unicode = 377;
 },
 {
-category = Base;
+category = Letter;
 glyphname = zacute;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12211,11 +12231,11 @@ width = 465;
 unicode = 378;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Zdotaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12228,11 +12248,11 @@ width = 600;
 unicode = 379;
 },
 {
-category = Base;
+category = Letter;
 glyphname = zdotaccent;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12245,11 +12265,11 @@ width = 465;
 unicode = 380;
 },
 {
-category = Base;
+category = Letter;
 glyphname = Zcaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12266,11 +12286,11 @@ width = 600;
 unicode = 381;
 },
 {
-category = Base;
+category = Letter;
 glyphname = zcaron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12287,11 +12307,11 @@ width = 465;
 unicode = 382;
 },
 {
-category = Base;
+category = Letter;
 glyphname = circumflex;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12312,11 +12332,11 @@ width = 421;
 unicode = 710;
 },
 {
-category = Base;
+category = Letter;
 glyphname = caron;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12337,11 +12357,11 @@ width = 421;
 unicode = 711;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ring;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12391,11 +12411,11 @@ width = 217;
 unicode = 730;
 },
 {
-category = Base;
+category = Letter;
 glyphname = tilde;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12446,11 +12466,11 @@ width = 256;
 unicode = 732;
 },
 {
-category = Base;
+category = Letter;
 glyphname = hungarumlaut;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12478,11 +12498,11 @@ width = 459;
 unicode = 733;
 },
 {
-category = Base;
+category = Letter;
 glyphname = pi;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12600,11 +12620,11 @@ width = 512;
 unicode = 960;
 },
 {
-category = Base;
+category = Letter;
 glyphname = endash;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12623,11 +12643,11 @@ width = 532;
 unicode = 8211;
 },
 {
-category = Base;
+category = Letter;
 glyphname = emdash;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12646,11 +12666,11 @@ width = 1044;
 unicode = 8212;
 },
 {
-category = Base;
+category = Letter;
 glyphname = quoteleft;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12688,11 +12708,11 @@ width = 254;
 unicode = 8216;
 },
 {
-category = Base;
+category = Letter;
 glyphname = quoteright;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12730,11 +12750,11 @@ width = 254;
 unicode = 8217;
 },
 {
-category = Base;
+category = Letter;
 glyphname = quotesinglbase;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12772,11 +12792,11 @@ width = 254;
 unicode = 8218;
 },
 {
-category = Base;
+category = Letter;
 glyphname = quotedblleft;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12842,11 +12862,11 @@ width = 466;
 unicode = 8220;
 },
 {
-category = Base;
+category = Letter;
 glyphname = quotedblright;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12912,11 +12932,11 @@ width = 466;
 unicode = 8221;
 },
 {
-category = Base;
+category = Letter;
 glyphname = quotedblbase;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -12982,11 +13002,11 @@ width = 466;
 unicode = 8222;
 },
 {
-category = Base;
+category = Letter;
 glyphname = ellipsis;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -13053,11 +13073,11 @@ width = 664;
 unicode = 8230;
 },
 {
-category = Base;
+category = Letter;
 glyphname = perthousand;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 width = 583;
 }
@@ -13065,11 +13085,11 @@ width = 583;
 unicode = 8240;
 },
 {
-category = Base;
+category = Letter;
 glyphname = partialdiff;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -13216,11 +13236,11 @@ width = 837;
 unicode = 8706;
 },
 {
-category = Base;
+category = Letter;
 glyphname = minus;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -13239,11 +13259,11 @@ width = 512;
 unicode = 8722;
 },
 {
-category = Base;
+category = Letter;
 glyphname = infinity;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -13326,11 +13346,11 @@ width = 512;
 unicode = 8734;
 },
 {
-category = Ligature;
+category = Letter;
 glyphname = uniFB00;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -13454,11 +13474,11 @@ width = 583;
 unicode = 64256;
 },
 {
-category = Ligature;
+category = Letter;
 glyphname = fi;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -13556,11 +13576,11 @@ width = 568;
 unicode = 64257;
 },
 {
-category = Ligature;
+category = Letter;
 glyphname = fl;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -13659,11 +13679,11 @@ width = 598;
 unicode = 64258;
 },
 {
-category = Ligature;
+category = Letter;
 glyphname = uniFB03;
 layers = (
 {
-layerId = default;
+layerId = "cf32f6cf-1d86-4317-9bc4-3fd8b0e211c1";
 name = Fore;
 shapes = (
 {
@@ -13817,6 +13837,11 @@ width = 823;
 unicode = 64259;
 }
 );
+instances = (
+{
+name = Regular;
+}
+);
 metrics = (
 {
 type = "italic angle";
@@ -13832,30 +13857,6 @@ type = ascender;
 },
 {
 type = descender;
-},
-{
-name = hheaLineGap;
-},
-{
-name = typoAscender;
-},
-{
-name = typoDescender;
-},
-{
-name = typoLineGap;
-},
-{
-name = winAscent;
-},
-{
-name = winDescent;
-},
-{
-name = hheaAscender;
-},
-{
-name = hheaDescender;
 },
 {
 name = subscriptXSize;
@@ -13902,7 +13903,7 @@ value = "Copyright (c) 1999-2010, Ben Weiner (ben@readingtype.org.uk), with Rese
 key = licenses;
 values = (
 {
-language = "en-US";
+language = ENG;
 value = "Copyright (c) 2010, Ben Weiner (ben@readingtype.org.uk), 
  with Reserved Font Name Bentham. 
  
